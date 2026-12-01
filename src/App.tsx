@@ -899,8 +899,13 @@ export default function App() {
       </main>
 
       <footer className="footer-note">
-        Data cuaca real-time, pembanding multi-model (Best Match, ECMWF, GFS NOAA), serta peta radar awan &amp; siklon
-        untuk Kabupaten Tapanuli Tengah &amp; Kota Sibolga.
+        <div>
+          Data cuaca real-time, pembanding multi-model (Best Match, ECMWF, GFS NOAA), serta peta radar awan &amp; siklon
+          untuk Kabupaten Tapanuli Tengah &amp; Kota Sibolga.
+        </div>
+        <div style={{ marginTop: 6, fontWeight: 600, color: '#cbd5e1' }}>
+          Copyright © 2026 by GEDANG
+        </div>
       </footer>
     </div>
   );
